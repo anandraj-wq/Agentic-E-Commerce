@@ -60,6 +60,9 @@
         .cta-gradient {
             background: linear-gradient(135deg, #0D9488 0%, #065F46 100%);
         }
+
+        details summary::-webkit-details-marker { display: none; }
+        details[open] summary svg { transform: rotate(180deg); }
     </style>
 </head>
 <body class="antialiased selection:bg-teal-100 selection:text-teal-900">
@@ -75,6 +78,7 @@
                 <button onclick="scrollToSection('benefits')" class="text-xs font-bold uppercase tracking-widest text-stone-500 hover:text-teal-600">Stakeholders</button>
                 <button onclick="scrollToSection('use-cases')" class="text-xs font-bold uppercase tracking-widest text-stone-500 hover:text-teal-600">Use Cases</button>
                 <button onclick="scrollToSection('implementation')" class="text-xs font-bold uppercase tracking-widest text-stone-500 hover:text-teal-600">Strategy</button>
+                <button onclick="scrollToSection('faqs')" class="text-xs font-bold uppercase tracking-widest text-stone-500 hover:text-teal-600">FAQ</button>
             </nav>
         </div>
     </header>
@@ -330,6 +334,56 @@
                         <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
                     </a>
                 </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section id="faqs" class="space-y-12 py-12">
+            <div class="text-center space-y-4">
+                <h2 class="text-4xl font-bold text-stone-800">Frequently Asked Questions</h2>
+                <p class="text-stone-500 max-w-2xl mx-auto">Understanding the mechanics of the agentic ecosystem.</p>
+            </div>
+
+            <div class="max-w-3xl mx-auto space-y-4">
+                <details class="group bg-white border border-stone-200 rounded-2xl overflow-hidden">
+                    <summary class="flex items-center justify-between p-6 cursor-pointer hover:bg-stone-50 transition-colors list-none">
+                        <h4 class="font-bold text-stone-800 text-sm italic">How do AI Agents ensure transaction security?</h4>
+                        <svg class="w-5 h-5 text-stone-400 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </summary>
+                    <div class="p-6 pt-0 text-sm text-stone-600 leading-relaxed border-t border-stone-100">
+                        Agentic Commerce uses the <strong>ACP (Agentic Commerce Protocol)</strong> which requires a cryptographic "handshake" between the agent and the merchant. All transactions require explicit user consent via secure tokens, ensuring that agents can only execute authorized actions within predefined limits.
+                    </div>
+                </details>
+
+                <details class="group bg-white border border-stone-200 rounded-2xl overflow-hidden">
+                    <summary class="flex items-center justify-between p-6 cursor-pointer hover:bg-stone-50 transition-colors list-none">
+                        <h4 class="font-bold text-stone-800 text-sm italic">Does the merchant lose control of the customer relationship?</h4>
+                        <svg class="w-5 h-5 text-stone-400 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </summary>
+                    <div class="p-6 pt-0 text-sm text-stone-600 leading-relaxed border-t border-stone-100">
+                        No. Merchants remain the <strong>Merchant of Record</strong>. UCP/ACP simply acts as a standardized interface. The merchant still handles fulfillment, branding, and customer service, while gaining access to a massive new audience of "agent-led" shoppers.
+                    </div>
+                </details>
+
+                <details class="group bg-white border border-stone-200 rounded-2xl overflow-hidden">
+                    <summary class="flex items-center justify-between p-6 cursor-pointer hover:bg-stone-50 transition-colors list-none">
+                        <h4 class="font-bold text-stone-800 text-sm italic">What is the technical barrier to implementing UCP?</h4>
+                        <svg class="w-5 h-5 text-stone-400 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </summary>
+                    <div class="p-6 pt-0 text-sm text-stone-600 leading-relaxed border-t border-stone-100">
+                        UCP is designed to be lightweight. For most retailers, it involves exposing a standardized JSON-LD feed or integrating with an MCP (Model Context Protocol) server. Most modern e-commerce platforms (Shopify, BigCommerce) are already developing native support for these protocols.
+                    </div>
+                </details>
+
+                <details class="group bg-white border border-stone-200 rounded-2xl overflow-hidden">
+                    <summary class="flex items-center justify-between p-6 cursor-pointer hover:bg-stone-50 transition-colors list-none">
+                        <h4 class="font-bold text-stone-800 text-sm italic">Can agents handle complex requests like 'eco-friendly' preferences?</h4>
+                        <svg class="w-5 h-5 text-stone-400 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </summary>
+                    <div class="p-6 pt-0 text-sm text-stone-600 leading-relaxed border-t border-stone-100">
+                        Yes. Because UCP standardizes metadata (materials, origin, carbon footprint), AI agents can parse thousands of products instantly to find items that match highly specific qualitative user intents that traditional filters often miss.
+                    </div>
+                </details>
             </div>
         </section>
 
